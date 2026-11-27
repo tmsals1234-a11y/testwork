@@ -1,0 +1,197 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>나의 홈페이지</title>
+
+    <style>
+        * {
+            box-sizing: border-box;
+        }
+
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            background-color: #f4f6f9;
+        }
+
+        header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            background-color: #172a46;
+            color: white;
+            padding: 20px 40px;
+        }
+
+        nav ul {
+            display: flex;
+            gap: 30px;
+            list-style: none;
+            padding: 0;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+        }
+
+        nav a:hover {
+            text-decoration: underline;
+        }
+
+        #home {
+            background-color: #345d91;
+            color: white;
+            text-align: center;
+            padding: 80px 20px;
+        }
+
+        #home h1 {
+            font-size: 35px;
+        }
+
+        #home a {
+            display: inline-block;
+            background-color: white;
+            color: #345d91;
+            padding: 12px 25px;
+            border-radius: 5px;
+            text-decoration: none;
+            margin-top: 20px;
+        }
+
+        #home a:hover {
+            background-color: lightblue;
+        }
+
+        main {
+            padding: 40px;
+        }
+
+        main h2 {
+            text-align: center;
+            margin-bottom: 30px;
+        }
+
+        article {
+            display: flex;
+            justify-content: center;
+            flex-wrap: wrap;
+            gap: 20px;
+        }
+
+        section {
+            width: 30%;
+            min-width: 230px;
+            background-color: white;
+            border: 1px solid #dddddd;
+            border-radius: 10px;
+            padding: 30px;
+            text-align: center;
+        }
+
+        section:hover {
+            background-color: #e5efff;
+            border-color: #345d91;
+        }
+
+        section p {
+            color: gray;
+            line-height: 1.8;
+        }
+
+        .icon {
+            font-size: 50px;
+        }
+
+        #contact {
+            text-align: center;
+            margin-top: 50px;
+            padding: 30px;
+            background-color: white;
+            border-radius: 10px;
+        }
+
+        footer {
+            background-color: #172a46;
+            color: white;
+            text-align: center;
+            padding: 25px;
+        }
+    </style>
+</head>
+
+<body>
+
+    <header>
+        <h2>MY WEBSITE</h2>
+
+        <nav>
+            <ul>
+                <li><a href="#home">홈</a></li>
+                <li><a href="#about">소개</a></li>
+                <li><a href="#projects">프로젝트</a></li>
+                <li><a href="#contact">연락처</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <div id="home">
+        <h1>나의 홈페이지에 오신 것을 환영합니다!</h1>
+        <p>프로그래밍과 새로운 기술을 공부하는 공간입니다.</p>
+
+        <a href="#about">더 알아보기</a>
+    </div>
+
+    <main id="about">
+
+        <h2>나의 관심 분야</h2>
+
+        <article id="projects">
+
+            <section>
+                <div class="icon">💻</div>
+                <h3>프로그래밍</h3>
+                <p>
+                    Java와 Python을 활용하여<br>
+                    다양한 프로그램을 개발합니다.
+                </p>
+            </section>
+
+            <section>
+                <div class="icon">🔐</div>
+                <h3>정보보안</h3>
+                <p>
+                    네트워크 보안과 웹 보안 등<br>
+                    다양한 보안 기술을 학습합니다.
+                </p>
+            </section>
+
+            <section>
+                <div class="icon">🌐</div>
+                <h3>웹 개발</h3>
+                <p>
+                    HTML, CSS, JavaScript를 활용하여<br>
+                    다양한 홈페이지를 제작합니다.
+                </p>
+            </section>
+
+        </article>
+
+        <div id="contact">
+            <h2>CONTACT</h2>
+            <p>소속 : 컴퓨터보안공학과</p>
+            <p>이메일 : example@email.com</p>
+            <p>관심 분야 : 프로그래밍 및 정보보안</p>
+        </div>
+
+    </main>
+
+    <footer>
+        <p>Copyright © 2026 MY WEBSITE. All Rights Reserved.</p>
+    </footer>
+
+</body>
+</html>
